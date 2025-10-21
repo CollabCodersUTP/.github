@@ -85,6 +85,3 @@ git push origin feature/nueva-funcion
 💼 LinkedIn: Darwin Santamaría
 
 <p align="center"> <strong>✨ “Colaborar, construir y compartir. Así se crea el futuro del desarrollo web.” ✨</strong> </p> <p align="center"> <sub>© 2025 CollabCodersUTP — Creando experiencias digitales con propósito.</sub> </p> ```
-
-   ```bash
-   git checkout -b feature/nueva-funcion
